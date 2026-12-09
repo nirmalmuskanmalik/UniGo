@@ -176,17 +176,23 @@ UniGo/
         │   ├── ReceiptsTable.jsx   # Reusable receipts table with search & actions
         │   ├── RegisterRouteModal.jsx # Student route selection modal with seat counters
         │   ├── StatusBadge.jsx     # Uniform status badge (Paid, Pending, Unpaid, Rejected)
+        │   ├── UniGoLogo.jsx       # Official UniGo brand emblem SVG
         │   └── UploadReceiptModal.jsx # PDF receipt uploader with validation
         └── pages/
             ├── Login.jsx           # Universal login screen with smart redirection
             ├── Register.jsx        # Commuter registration screen
             ├── StudentDashboard.jsx# Student commute dashboard & rejection alert view
+            ├── RouteEnrollment.jsx # Campus route catalog, stops & seat enrollment
+            ├── StudentRouteChange.jsx # Student route change request portal
             ├── AccountsDashboard.jsx# Accounts overview dashboard & review queue
             ├── PendingReceipts.jsx # Dedicated receipts audit queue
             ├── VerifyReceipt.jsx   # Split-screen PDF canvas verification view
             ├── ReceiptsHistory.jsx # Historical audit ledger with search & pagination
+            ├── StudentLedger.jsx   # Directory of registered commuters & fee status
             ├── StudentDetail.jsx   # Student financial dossier & milestone timeline
             ├── AdminDashboard.jsx  # Fleet operations, route editor & rosters
+            ├── AdminRegistrations.jsx # Master student roster & route transfer approvals
+            ├── AdminSchedules.jsx  # Campus fleet timetables & Friday protocols
             └── NotificationsPage.jsx # Full-page notification center
 ```
 
